@@ -1,16 +1,73 @@
-# React + Vite
+# Online Banking Management System – Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive web-based Online Banking Management System built using React and Bootstrap. It provides customers with a simple interface to manage their demo banking activities and administrators with customer management features.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Customer registration and login
+- Customer dashboard
+- View account balance
+- Deposit money
+- Withdraw money
+- Transaction history
+- Search and filter transactions
+- Download transaction and payment receipts as PDF
+- Admin dashboard
+- Search and view customer details
+- Block and activate customer accounts
+- Dark mode and light mode
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- Vite
+- JavaScript
+- Bootstrap
+- Axios
+- React Router
+- jsPDF
+- CSS
 
-## Expanding the ESLint configuration
+## Backend Integration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+This frontend communicates with the Spring Boot REST API.
+
+Backend repository: https://github.com/pratikdhone086-dev/online-banking-backend
+
+Default API URL:
+
+`http://localhost:8080/api`
+
+## Run Locally
+
+1. Clone the repository:
+
+   `git clone https://github.com/pratikdhone086-dev/online-banking-frontend.git`
+
+2. Open the project folder:
+
+   `cd online-banking-frontend`
+
+3. Install dependencies:
+
+   `npm install`
+
+4. Start the development server:
+
+   `npm run dev`
+
+5. Open the URL displayed in your terminal, usually:
+
+   `http://localhost:5173`
+
+Make sure the Spring Boot backend and MySQL database are running.
+
+## Project Type
+
+Educational full-stack banking simulation project. Use fictional test accounts and data only.
+
+## Developer
+
+Pratik Vijay Dhone
+
+GitHub: https://github.com/pratikdhone086-dev
